@@ -27,14 +27,16 @@ allowed_origins = [
     for origin in settings.CLIENT_URL.split(",")
     if origin.strip()
 ]
-for local_origin in (
+for default_origin in (
     "http://localhost:5173",
     "http://127.0.0.1:5173",
     "http://localhost:5174",
     "http://127.0.0.1:5174",
+    "https://inner-eye-attendance.vercel.app",
+    "https://client-azure-two.vercel.app",
 ):
-    if local_origin not in allowed_origins:
-        allowed_origins.append(local_origin)
+    if default_origin not in allowed_origins:
+        allowed_origins.append(default_origin)
 
 app.add_middleware(
     CORSMiddleware,

@@ -1,0 +1,30 @@
+# Python & Virtual Environment
+server/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Node.js & Frontend Build
+client/node_modules/
+node_modules/
+client/dist/
+dist/
+npm-debug.log*
+
+# Secrets & Environment Variables (keep .env.example tracked)
+.env
+server/.env
+client/.env
+env.txt
+*.local
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

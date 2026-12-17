@@ -1,0 +1,76 @@
+========================================================================================
+ATTENDANCEFLOW — CLEAN DATABASE CREDENTIALS (1 HR ADMIN + 50 UNIQUE EMPLOYEES)
+========================================================================================
+
+FRONTEND URL: http://localhost:5173
+BACKEND API:  http://localhost:5000/api/v1
+SWAGGER DOCS: http://localhost:5000/docs
+
+STATUS: Clean DB — 0 employees checked in today, 0 face data enrolled.
+SHIFTS: 40 Night Shift (21:00-06:00) | 10 Morning Shift (09:00-18:00)
+
+----------------------------------------------------------------------------------------
+1. HR ADMIN PORTAL (HIDDEN ROUTE: /admin)
+----------------------------------------------------------------------------------------
+Login Route:     http://localhost:5173/admin
+Dashboard Route: http://localhost:5173/admin/dashboard
+Email:           hr@innereye.com
+Password:        Admin@123
+Code:            HR-0001 (Priya Sharma)
+
+----------------------------------------------------------------------------------------
+2. EMPLOYEE PORTAL (/login, /register -> /dashboard)
+----------------------------------------------------------------------------------------
+CODE       NAME                   EMAIL                    PASSWORD        DEPT          SHIFT
+------------------------------------------------------------------------------------------------
+EMP-1001   Aarav Mehta            emp01@innereye.com       EmpPass#1001    Engineering   Night (21:00-06:00)
+EMP-1002   Sneha Roy              emp02@innereye.com       EmpPass#1002    Operations    Night (21:00-06:00)
+EMP-1003   Rohan Verma            emp03@innereye.com       EmpPass#1003    Product       Night (21:00-06:00)
+EMP-1004   Ananya Iyer            emp04@innereye.com       EmpPass#1004    Design        Night (21:00-06:00)
+EMP-1005   Kabir Nair             emp05@innereye.com       EmpPass#1005    Finance       Night (21:00-06:00)
+EMP-1006   Meera Kulkarni         emp06@innereye.com       EmpPass#1006    Security      Night (21:00-06:00)
+EMP-1007   Vivaan Sharma          emp07@innereye.com       EmpPass#1007    Support       Night (21:00-06:00)
+EMP-1008   Diya Patel             emp08@innereye.com       EmpPass#1008    Engineering   Night (21:00-06:00)
+EMP-1009   Aditya Gupta           emp09@innereye.com       EmpPass#1009    Operations    Night (21:00-06:00)
+EMP-1010   Ishita Bose            emp10@innereye.com       EmpPass#1010    Product       Night (21:00-06:00)
+EMP-1011   Arjun Reddy            emp11@innereye.com       EmpPass#1011    Design        Night (21:00-06:00)
+EMP-1012   Kavya Joshi            emp12@innereye.com       EmpPass#1012    Finance       Night (21:00-06:00)
+EMP-1013   Reyansh Kapoor         emp13@innereye.com       EmpPass#1013    Security      Night (21:00-06:00)
+EMP-1014   Nisha Menon            emp14@innereye.com       EmpPass#1014    Support       Night (21:00-06:00)
+EMP-1015   Siddharth Sinha        emp15@innereye.com       EmpPass#1015    Engineering   Night (21:00-06:00)
+EMP-1016   Pooja Desai            emp16@innereye.com       EmpPass#1016    Operations    Night (21:00-06:00)
+EMP-1017   Vikram Bhat            emp17@innereye.com       EmpPass#1017    Product       Night (21:00-06:00)
+EMP-1018   Riya Chatterjee        emp18@innereye.com       EmpPass#1018    Design        Night (21:00-06:00)
+EMP-1019   Karan Rao              emp19@innereye.com       EmpPass#1019    Finance       Night (21:00-06:00)
+EMP-1020   Neha Malhotra          emp20@innereye.com       EmpPass#1020    Security      Night (21:00-06:00)
+EMP-1021   Dev Banerjee           emp21@innereye.com       EmpPass#1021    Support       Night (21:00-06:00)
+EMP-1022   Tanya Saxena           emp22@innereye.com       EmpPass#1022    Engineering   Night (21:00-06:00)
+EMP-1023   Nikhil Chauhan         emp23@innereye.com       EmpPass#1023    Operations    Night (21:00-06:00)
+EMP-1024   Shruti Das             emp24@innereye.com       EmpPass#1024    Product       Night (21:00-06:00)
+EMP-1025   Pranav Ghosh           emp25@innereye.com       EmpPass#1025    Design        Night (21:00-06:00)
+EMP-1026   Aditi Bansal           emp26@innereye.com       EmpPass#1026    Finance       Night (21:00-06:00)
+EMP-1027   Rahul Trivedi          emp27@innereye.com       EmpPass#1027    Security      Night (21:00-06:00)
+EMP-1028   Swati Kamble           emp28@innereye.com       EmpPass#1028    Support       Night (21:00-06:00)
+EMP-1029   Harsh Tiwari           emp29@innereye.com       EmpPass#1029    Engineering   Night (21:00-06:00)
+EMP-1030   Simran Jain            emp30@innereye.com       EmpPass#1030    Operations    Night (21:00-06:00)
+EMP-1031   Manish Mishra          emp31@innereye.com       EmpPass#1031    Product       Night (21:00-06:00)
+EMP-1032   Kriti Pillai           emp32@innereye.com       EmpPass#1032    Design        Night (21:00-06:00)
+EMP-1033   Gaurav Shetty          emp33@innereye.com       EmpPass#1033    Finance       Night (21:00-06:00)
+EMP-1034   Pallavi Chopra         emp34@innereye.com       EmpPass#1034    Security      Night (21:00-06:00)
+EMP-1035   Yash Khanna            emp35@innereye.com       EmpPass#1035    Support       Night (21:00-06:00)
+EMP-1036   Sanya Agarwal          emp36@innereye.com       EmpPass#1036    Engineering   Night (21:00-06:00)
+EMP-1037   Varun Sengupta         emp37@innereye.com       EmpPass#1037    Operations    Night (21:00-06:00)
+EMP-1038   Megha Kaur             emp38@innereye.com       EmpPass#1038    Product       Night (21:00-06:00)
+EMP-1039   Akash Bajaj            emp39@innereye.com       EmpPass#1039    Design        Night (21:00-06:00)
+EMP-1040   Bhavna Dutta           emp40@innereye.com       EmpPass#1040    Finance       Night (21:00-06:00)
+EMP-1041   Saurabh Pandey         emp41@innereye.com       EmpPass#1041    Security      Morning (09:00-18:00)
+EMP-1042   Aarti Vyas             emp42@innereye.com       EmpPass#1042    Support       Morning (09:00-18:00)
+EMP-1043   Deepak Bhattacharya    emp43@innereye.com       EmpPass#1043    Engineering   Morning (09:00-18:00)
+EMP-1044   Radhika Seth           emp44@innereye.com       EmpPass#1044    Operations    Morning (09:00-18:00)
+EMP-1045   Tarun Awasthi          emp45@innereye.com       EmpPass#1045    Product       Morning (09:00-18:00)
+EMP-1046   Sakshi Mittal          emp46@innereye.com       EmpPass#1046    Design        Morning (09:00-18:00)
+EMP-1047   Kunal Arora            emp47@innereye.com       EmpPass#1047    Finance       Morning (09:00-18:00)
+EMP-1048   Divya Srivastava       emp48@innereye.com       EmpPass#1048    Security      Morning (09:00-18:00)
+EMP-1049   Mohit Hegde            emp49@innereye.com       EmpPass#1049    Support       Morning (09:00-18:00)
+EMP-1050   Nandini Kohli          emp50@innereye.com       EmpPass#1050    Engineering   Morning (09:00-18:00)
+================================================================================================
